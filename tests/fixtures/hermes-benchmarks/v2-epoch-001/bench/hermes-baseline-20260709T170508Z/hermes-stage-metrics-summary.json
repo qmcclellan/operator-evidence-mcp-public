@@ -1,0 +1,39 @@
+{
+  "metricsHarvested": true,
+  "tracesMatched": 100,
+  "tracesTotal": 100,
+  "filesScanned": 4,
+  "linesScanned": 97090,
+  "malformed": 0,
+  "stageTimerCount": 13,
+  "unit": "ms",
+  "stages": [
+    {
+      "name": "manifest.append.duration",
+      "n": 100,
+      "avg": 2.45,
+      "p50": 2,
+      "p95": 5,
+      "p99": 6,
+      "max": 6
+    },
+    {
+      "name": "enrich.step.duration",
+      "n": 500,
+      "avg": 0.87,
+      "p50": 0,
+      "p95": 5,
+      "p99": 7,
+      "max": 8
+    },
+    {
+      "name": "commit.sync.duration",
+      "n": 100,
+      "avg": 0.22,
+      "p50": 0,
+      "p95": 1,
+      "p99": 3,
+      "max": 3
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "produced": 100,
+  "classificationCoreCompletedDelta": 100,
+  "metadataEnrichedDelta": 100,
+  "hermesDlqDelta": 3,
+  "hermesDlqAbsolute": 13,
+  "metricsHarvested": false,
+  "drained": 1
+}

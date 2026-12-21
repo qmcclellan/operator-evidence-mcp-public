@@ -1,0 +1,20 @@
+[
+  {
+    "trace_id": "trace-demo-001",
+    "title": "Queue latency sample",
+    "message": "Observed queue latency remained within the demo threshold.",
+    "tags": ["latency", "queue"]
+  },
+  {
+    "trace_id": "trace-demo-002",
+    "title": "Read-only access sample",
+    "message": "The server returned fixture data without mutating evidence files.",
+    "tags": ["read-only", "fixture"]
+  },
+  {
+    "trace_id": "trace-demo-003",
+    "title": "Summary lookup sample",
+    "message": "Latest summary lookup returned a bounded public response.",
+    "tags": ["summary", "safe"]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "epochId": "v2-epoch-001",
+  "produced": 100,
+  "classificationCoreCompletedDelta": 100,
+  "metadataEnrichedDelta": 100,
+  "hermesDlqDelta": 0,
+  "hermesDlqAbsolute": 10,
+  "metricsHarvested": true,
+  "drained": 1
+}

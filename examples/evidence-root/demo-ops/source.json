@@ -1,0 +1,6 @@
+{
+  "id": "demo-ops",
+  "name": "Demo Operations Evidence",
+  "description": "Public-safe fixture evidence for a sample read-only operations sidecar.",
+  "tags": ["fixture", "read-only", "operator-evidence"]
+}

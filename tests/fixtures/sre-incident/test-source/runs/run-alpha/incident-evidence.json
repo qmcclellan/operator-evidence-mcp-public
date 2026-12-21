@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "runId": "20260101T120000Z",
+  "digPlateId": "fixture-plate-001",
+  "benchmarkWindow": {
+    "start": "2026-01-01T11:00:00Z",
+    "end": "2026-01-01T12:00:00Z",
+    "boundary": "inclusive"
+  },
+  "incidents": [
+    {
+      "service": "alpha-service",
+      "stage": "parse",
+      "failureCode": "PARSE_ERROR",
+      "failureAction": "skip",
+      "traceId": "trace-alpha-001",
+      "sourcePath": "alpha.jsonl",
+      "sourceType": "jsonl",
+      "occurrences": 3,
+      "firstTimestamp": "2026-01-01T11:01:00Z",
+      "lastTimestamp": "2026-01-01T11:30:00Z",
+      "evidenceReferences": [
+        {"sourceFile": "alpha.jsonl", "sourceLine": 5},
+        {"sourceFile": "alpha.jsonl", "sourceLine": 12}
+      ]
+    },
+    {
+      "service": "beta-service",
+      "stage": "normalize",
+      "failureCode": "MISSING_FIELD",
+      "failureAction": null,
+      "traceId": "trace-beta-001",
+      "sourcePath": "beta.jsonl",
+      "sourceType": "jsonl",
+      "occurrences": 1,
+      "firstTimestamp": "2026-01-01T11:45:00Z",
+      "lastTimestamp": "2026-01-01T11:45:00Z",
+      "evidenceReferences": []
+    }
+  ],
+  "metrics": {
+    "finalKafkaLag": 0,
+    "manifestCollisionCount": 2
+  },
+  "inputMutation": {
+    "detected": false,
+    "changedInputCount": 0
+  },
+  "recordCounts": {
+    "included": 4,
+    "excluded": 1,
+    "missingTimestamp": 0,
+    "invalidTimestamp": 0
+  }
+}

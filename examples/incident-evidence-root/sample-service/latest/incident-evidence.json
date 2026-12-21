@@ -1,0 +1,55 @@
+{
+  "digPlateId": "DIG-AAA",
+  "incidents": [
+    {
+      "evidenceReferences": [
+        {
+          "sourceFile": "starkgrid_incidents.jsonl",
+          "sourceLine": 3
+        }
+      ],
+      "failureAction": "DLQ",
+      "failureCode": "ATLAS_EXTRACTION_FAILED",
+      "firstTimestamp": "2026-06-19T17:12:00Z",
+      "lastTimestamp": "2026-06-19T17:12:00Z",
+      "occurrences": 1,
+      "service": "argus",
+      "sourcePath": "order-guides/b.xlsx",
+      "sourceType": "XLSX",
+      "stage": "ARGUS_EXTRACT",
+      "traceId": "DIG-AAA::t2"
+    },
+    {
+      "evidenceReferences": [
+        {
+          "sourceFile": "starkgrid_incidents.jsonl",
+          "sourceLine": 1
+        },
+        {
+          "sourceFile": "starkgrid_incidents.jsonl",
+          "sourceLine": 2
+        }
+      ],
+      "failureAction": "DLQ",
+      "failureCode": "ATLAS_IO_FAILURE",
+      "firstTimestamp": "2026-06-19T17:10:00Z",
+      "lastTimestamp": "2026-06-19T17:11:00Z",
+      "occurrences": 2,
+      "service": "argus",
+      "sourcePath": "order-guides/a.xlsx",
+      "sourceType": "XLSX",
+      "stage": "ARGUS_EXTRACT",
+      "traceId": "DIG-AAA::t1"
+    }
+  ],
+  "inputMutation": {
+    "changedInputCount": 0,
+    "detected": true
+  },
+  "metrics": {
+    "finalKafkaLag": 2,
+    "manifestCollisionCount": 0
+  },
+  "runId": "run-001",
+  "schemaVersion": "1.0"
+}

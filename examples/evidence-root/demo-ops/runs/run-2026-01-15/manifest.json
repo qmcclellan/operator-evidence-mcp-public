@@ -1,0 +1,9 @@
+{
+  "run_id": "run-2026-01-15",
+  "title": "Fixture baseline review",
+  "status": "complete",
+  "summary": "Baseline sample run completed using static evidence only.",
+  "snippet": "The baseline fixture documents read-only behavior and safe public evidence fields.",
+  "tags": ["baseline", "fixture", "read-only"],
+  "artifacts": ["summary", "trace-samples"]
+}

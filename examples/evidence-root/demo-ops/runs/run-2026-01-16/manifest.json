@@ -1,0 +1,9 @@
+{
+  "run_id": "run-2026-01-16",
+  "title": "Latency fixture review",
+  "status": "complete",
+  "summary": "Sample latency evidence was reviewed from static JSON fixtures.",
+  "snippet": "Latency observations remained below the public demo threshold in trace samples.",
+  "tags": ["latency", "trace", "fixture"],
+  "artifacts": ["summary", "trace-samples"]
+}

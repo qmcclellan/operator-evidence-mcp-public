@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "operator-evidence-mcp": {
+      "command": "operator-evidence-mcp",
+      "env": {
+        "OPERATOR_EVIDENCE_ROOT": "/path/to/public/evidence-root"
+      }
+    }
+  }
+}
